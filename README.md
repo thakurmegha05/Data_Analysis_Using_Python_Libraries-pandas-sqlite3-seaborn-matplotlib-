@@ -43,3 +43,5 @@ The `customers` table contains the following fields:
 ## Results
 
 The chart makes it easy to compare the combined customer spending recorded for each city.
+<img width="1917" height="923" alt="Screenshot 2026-12-31 000334" src="https://github.com/user-attachments/assets/c0c170fa-f476-4984-9ecd-fe3de5bfc9d4" />
+
