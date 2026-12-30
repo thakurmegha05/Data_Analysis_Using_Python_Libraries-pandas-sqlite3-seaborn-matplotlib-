@@ -35,12 +35,11 @@ The `customers` table contains the following fields:
 
 ## Analysis
 
-The SQL query groups customers by city and calculates the sum of `total_spent` for each city. The result is loaded into a pandas DataFrame and used to create a bar chart comparing total sales across cities.
+1. The SQL query groups customers by city and calculates the sum of `total_spent` for each city. The result is loaded into a pandas DataFrame and used to create a bar chart comparing total sales across cities.
+2. Which customers have a total_spent value greater than 500?
+3. What is the average age of the customers?
+4. How many customers are there in each city?
 
 ## Results
 
 The chart makes it easy to compare the combined customer spending recorded for each city.
-
-1. Clone this repository:
-   ```bash
-   git clone https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git
